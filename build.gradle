@@ -22,7 +22,7 @@ dependencies {
     if (parent != null) { // should only be true if we're in the plugin project
         api parent.project(":api:common")
     } else { // or maybe we're compiling outside the plugin project
-        api "com.github.SNWCreations.RunForMoney3API:common:main-SNAPSHOT"
+        api "com.github.SNWCreations.RunForMoney3API:common:main-c9ba35981e-1"
     }
 
     compileOnly lombok
