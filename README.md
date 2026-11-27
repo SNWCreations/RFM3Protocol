@@ -36,6 +36,6 @@ dependencies {
 
 RFM3Protocol - 逃走中插件第三代的网络协议
 
-Copyright (C) 2024, 2025 SNWCreations, 使用 Apache License 2.0 。
+Copyright (C) 2024, 2025, 2026 SNWCreations, 使用 Apache License 2.0 。
 
 关于许可条款，详见 `LICENSE` 文件。
